@@ -1,0 +1,24 @@
+name: audio_visualizer_gpt
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  fftea: ^1.5.0+1
+  file_picker: ^10.3.3
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0
+  just_audio: ^0.10.5
+  record: ^6.1.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
